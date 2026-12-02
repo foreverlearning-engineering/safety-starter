@@ -1,0 +1,14 @@
+{
+  "name": "safety-first-check",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Build with Safety, step 1: your first check.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.ts",
+    "test": "node --test"
+  }
+}
